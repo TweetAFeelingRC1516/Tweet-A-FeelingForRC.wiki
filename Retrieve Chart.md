@@ -1,4 +1,4 @@
-[Back to API](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/API)  
+[Back to API](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/API)  
 
 #**Retrieve Chart**
 
@@ -75,4 +75,4 @@ _user1_%_user2_ (**only** Bar and Bar-* chart types) | All the words in common i
   
 
   
-[Back to API](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/API)
+[Back to API](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/API)

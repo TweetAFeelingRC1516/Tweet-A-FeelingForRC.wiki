@@ -1,4 +1,4 @@
-[Back to API](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/API)  
+[Back to API](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/API)  
 
 #**Set Notifications**
 
@@ -69,4 +69,4 @@ At least one of the following fields must be specified:
   
 
   
-[Back to API](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/API)
+[Back to API](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/API)

@@ -12,17 +12,17 @@ ___
 
 ##Architecture
 
-[[https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/doc/Architecture.png|alt=Architecture]]
+[[https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/doc/Architecture.png|alt=Architecture]]
 
 ___
 
 ##Services
 
 Listed by specified criteria:  
-* [External REST services](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki#external-rest-services)
-* [Commercial services](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki#commercial-services)
-* [Oauth-accessed services](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki#oauth-accessed-services)
-* [Asynchronous notification service](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki#asynchronous-notification-service)
+* [External REST services](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki#external-rest-services)
+* [Commercial services](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki#commercial-services)
+* [Oauth-accessed services](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki#oauth-accessed-services)
+* [Asynchronous notification service](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki#asynchronous-notification-service)
 
 ####External REST services
 
@@ -47,4 +47,4 @@ ___
 
 ##REST API implemented
 
-[REST API List](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/API)
+[REST API List](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/API)

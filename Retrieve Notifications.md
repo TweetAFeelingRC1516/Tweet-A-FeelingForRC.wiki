@@ -1,4 +1,4 @@
-[Back to API](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/API)  
+[Back to API](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/API)  
 
 #**Retrieve Notifications**
 
@@ -45,4 +45,4 @@ body: | JSON object
   
 
   
-[Back to API](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/API)
+[Back to API](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/API)

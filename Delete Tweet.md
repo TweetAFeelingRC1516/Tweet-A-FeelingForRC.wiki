@@ -1,4 +1,4 @@
-[Back to API](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/API)  
+[Back to API](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/API)  
 
 #**Delete Tweet**
 
@@ -49,4 +49,4 @@ Obviously the message you want to delete must have been created by you.
   
 
   
-[Back to API](https://github.com/Silvernightwolf/Tweet-A-FeelingForRC/wiki/API)
+[Back to API](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/API)
