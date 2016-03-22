@@ -20,7 +20,7 @@ ___
 * [Retrieve Dataset](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/Retrieve-Dataset)  
 	Retrieves a list of significant words used in posts (tweets), all or only those matching specified conditions, and the number of occurences of said words.
 * [Retrieve Chart](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/Retrieve-Chart)  
-	Generates an URL to a `.png` chart, the type and scope of which is specified in the request.
+	Generates an URL to a `.png` chart, the type and scope of which are specified in the request.
 * [Set Notifications](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/Set-Notifications)  
 	Sets or unsets the Feelings and or Topics for which notifications (see below) are wanted.
 * [Retrieve Notifications](https://github.com/TweetAFeelingRC1516/Tweet-A-FeelingForRC/wiki/Retrieve-Notifications)  
